@@ -1,0 +1,2 @@
+# Medcore
+tibbiyot ilovasi
